@@ -1,1 +1,67 @@
-# ascension-privacy
+# Privacy Policy for Ascension: Gym and Nutrition
+
+**Effective date:** November 27, 2026
+
+Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app for tracking workouts, food and body weight. This policy explains what information we collect, how 
+we use it, who it is shared with, and the choices you have.
+                                                                                                                                                                                  
+## 1. Information we collect
+
+**Account information.** When you create an account we collect your first name, last name, username and email address. Sign-in is handled by AWS Cognito. We send a verification code to your email to confirm it. We never see your password in readable form.
+
+**Profile information.** You may enter your gender, age, height and body weight. We use these to calculate strength standards, nutrition targets and progress. Age must be between 13 and 100.
+
+**Fitness and nutrition logs.** We store the workouts, exercises, sets, goals, body-weight entries, foods, meals and settings (such as units and accent color) that you enter. Progress values such as experience points, personal records and streaks are calculated from your logs.
+
+**Social features.** If you use friends: your username, friend requests and connections, people you block, and workouts or meals you choose to share with a friend. Each friend only sees the body weight, nutrition or muscle-level information that you turn on for that friend in your sharing settings. Everything is off by default.
+
+**Camera.** With your permission, the camera is used only to scan food barcodes and nutrition labels. Camera frames are read in memory on your device and are never saved or uploaded as photos or video. When a barcode is scanned, the barcode number (not an image) is sent to our servers to look up the product.
+
+**Subscription status.** Ascension Pro is an auto-renewing subscription handled by Apple through the App Store. We receive signed transaction information from Apple (such as product, status and expiry date) to turn Pro features on or off. We do not receive your payment card or Apple Account payment details.
+
+**Technical data.** Our servers keep short-lived operational logs (such as request details and errors) for up to 7 days to keep the service running and secure.
+
+**Foods you add to the shared catalog.** When you save a food that you entered manually, from a label scan, or from the community database, its details (name, brand, serving size and nutrition values) may be added to a shared food catalog so other users can find it. These entries are stored under an anonymous identifier, not your name or username. Product data from Open Food Facts is never added to the shared catalog.
+
+## 2. How we use your information
+
+- To provide, maintain and sync your tracking features across your devices.
+- To authenticate your account and send verification and password-reset codes.
+- To calculate strength standards, nutrition targets, goals and progress.
+- To let you connect and share with friends you choose.
+- To manage your Ascension Pro subscription.
+- To keep the service secure and prevent abuse.
+
+We do **not** sell your personal information, show third-party advertising, track you across other companies' apps or websites, or use third-party analytics or advertising SDKs.
+
+## 3. Who we share information with
+
+- **Friends you choose.** Only what you share, as described above.
+- **Service providers.** Amazon Web Services (hosting, database and sign-in) and Apple (App Store subscriptions) process data on our behalf.
+- **Open Food Facts.** When you scan a barcode, our servers look it up using Open Food Facts, a public food database. Only the barcode number is sent.
+- **Legal reasons.** We may disclose information if required by law or to protect the rights and safety of our users.
+
+## 4. Storage and security
+
+Your data is stored on AWS infrastructure in the United States and is sent over encrypted HTTPS/TLS connections. A copy of your data is also kept on your device so the app works offline. No system is perfectly secure, but we limit access and use encryption in transit to protect your information.
+
+## 5. Retention and account deletion
+
+We keep your data until you delete it or your account. You can permanently delete your account and associated data at any time in the app under **Settings → Account → Delete Account**. Deletion removes your profile, workouts, nutrition and weight logs, friend connections, shares you sent that are still waiting in other users' inboxes, and your sign-in account. Foods contributed to the shared catalog are stored without your identity and may remain. Short-lived operational logs expire on their own within 7 days.
+
+## 6. Your choices and rights
+
+You can view and edit your profile and logs in the app, change what you share with each friend, remove friends or block users, turn off camera access in iOS Settings, and delete your account. Depending on where you live, you may have additional rights to access, correct or delete your information. To make a request, contact us using the details below.
+
+## 7. Children
+
+Ascension is not directed to children under 13, and we do not knowingly collect information from them. If you believe a child under 13 has created an account, contact us and we will delete it.
+
+## 8. Changes to this policy
+
+We may update this policy from time to time. We will change the effective date at the top, and for significant changes we will notify you in the app.
+
+## 9. Contact us
+
+Questions or requests about this policy or your data:
+**Email:** shaurya.saxena03@gmail.com
