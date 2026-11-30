@@ -1,23 +1,22 @@
 # Privacy Policy for Ascension: Gym and Nutrition
 
-**Effective date:** November 29, 2026
+**Effective date:** November 30, 2026
 
-Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app for tracking workouts, food and body weight. This policy explains what information we collect, how 
-we use it, who it is shared with, and the choices you have.
-                                                                                                                                                                                  
+Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app for tracking workouts, food and body weight. This policy explains what information we collect, how we use it, who it is shared with, and the choices you have.
+
 ## 1. Information we collect
 
 **Account information.** When you create an account we collect your first name, last name, username and email address. Sign-in is handled by AWS Cognito. We send a verification code to your email to confirm it. We never see your password in readable form.
 
 **Profile information.** You may enter your gender, age, height and body weight. We use these to calculate strength standards, nutrition targets and progress. Age must be between 13 and 100.
 
-**Fitness and nutrition logs.** We store the workouts, exercises, sets, goals, body-weight entries, foods, meals and settings (such as units and accent color) that you enter. Progress values such as experience points, personal records and streaks are calculated from your logs.
+**Fitness and nutrition logs.** We store the workouts, exercises, sets, goals, body-weight entries (including weights saved from Apple Health, described below), foods, meals and settings (such as units and accent color) that you enter. Progress values such as experience points, personal records and streaks are calculated from your logs.
 
 **Social features.** If you use friends: your username, friend requests and connections, people you block, and workouts or meals you choose to share with a friend. Each friend only sees the body weight, nutrition or muscle-level information that you turn on for that friend in your sharing settings. Everything is off by default.
 
 **Camera.** With your permission, the camera is used only to scan food barcodes and nutrition labels. Camera frames are read in memory on your device and are never saved or uploaded as photos or video. When a barcode is scanned, the barcode number (not an image) is sent to our servers to look up the product.
 
-**Apple Health.** Ascension can read your step count, active calories, workouts and body weight from Apple Health (HealthKit) to show them in the app, but only if you turn on Connect Apple Health. This access is read-only. Ascension never writes to Apple Health, and this data stays on your device: it is not uploaded to our servers, shared with friends, or used for advertising. You can turn it off at any time in iOS Settings → Health → Data Access & Devices.
+**Apple Health.** If you turn on Connect Apple Health, Ascension can read your step count, active calories, workouts and body weight from Apple Health (HealthKit). This access is read-only: Ascension never writes to Apple Health. Your step count, active calories and Apple Health workouts are only shown in the app: they stay on your device and are not uploaded to our servers or shared with friends. **Body weight is the exception.** For any of the last 30 days on which you have not logged a weight in Ascension, Ascension saves that day's first Apple Health body-weight reading to your Ascension weight log. A weight you log in Ascension always takes priority and is never replaced by Apple Health. A weight saved from Apple Health is treated like one you enter yourself: it is stored on our servers with your account, used to calculate your progress, strength standards and nutrition targets, and shown to a friend only if you turn on body-weight sharing for that friend. Weights saved from Apple Health are labeled in your weight history, and you can edit or delete them; a day you delete is not filled again. Turning off Connect Apple Health stops new weights from being saved; weights already saved stay in your log until you delete them or your account. Apple Health data is never used for advertising or sold. You can turn off Apple Health access at any time in iOS Settings → Health → Data Access & Devices.
 
 **Subscription status.** Ascension Pro is an auto-renewing subscription handled by Apple through the App Store. We receive signed transaction information from Apple (such as product, status and expiry date) to turn Pro features on or off. We do not receive your payment card or Apple Account payment details.
 
