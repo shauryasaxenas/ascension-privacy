@@ -1,6 +1,6 @@
 # Privacy Policy for Ascension: Gym and Nutrition
 
-**Effective date:** November 27, 2026
+**Effective date:** November 29, 2026
 
 Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app for tracking workouts, food and body weight. This policy explains what information we collect, how 
 we use it, who it is shared with, and the choices you have.
@@ -16,6 +16,8 @@ we use it, who it is shared with, and the choices you have.
 **Social features.** If you use friends: your username, friend requests and connections, people you block, and workouts or meals you choose to share with a friend. Each friend only sees the body weight, nutrition or muscle-level information that you turn on for that friend in your sharing settings. Everything is off by default.
 
 **Camera.** With your permission, the camera is used only to scan food barcodes and nutrition labels. Camera frames are read in memory on your device and are never saved or uploaded as photos or video. When a barcode is scanned, the barcode number (not an image) is sent to our servers to look up the product.
+
+**Apple Health.** Ascension can read your step count, active calories, workouts and body weight from Apple Health (HealthKit) to show them in the app, but only if you turn on Connect Apple Health. This access is read-only. Ascension never writes to Apple Health, and this data stays on your device: it is not uploaded to our servers, shared with friends, or used for advertising. You can turn it off at any time in iOS Settings → Health → Data Access & Devices.
 
 **Subscription status.** Ascension Pro is an auto-renewing subscription handled by Apple through the App Store. We receive signed transaction information from Apple (such as product, status and expiry date) to turn Pro features on or off. We do not receive your payment card or Apple Account payment details.
 
@@ -51,7 +53,7 @@ We keep your data until you delete it or your account. You can permanently delet
 
 ## 6. Your choices and rights
 
-You can view and edit your profile and logs in the app, change what you share with each friend, remove friends or block users, turn off camera access in iOS Settings, and delete your account. Depending on where you live, you may have additional rights to access, correct or delete your information. To make a request, contact us using the details below.
+You can view and edit your profile and logs in the app, change what you share with each friend, remove friends or block users, turn off camera or Apple Health access in iOS Settings, and delete your account. Depending on where you live, you may have additional rights to access, correct or delete your information. To make a request, contact us using the details below.
 
 ## 7. Children
 
