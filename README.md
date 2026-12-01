@@ -1,6 +1,6 @@
 # Privacy Policy for Ascension: Gym and Nutrition
 
-**Effective date:** November 30, 2026
+**Effective date:** December 1, 2026
 
 Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app for tracking workouts, food and body weight. This policy explains what information we collect, how we use it, who it is shared with, and the choices you have.
 
@@ -20,16 +20,20 @@ Ascension: Gym and Nutrition ("Ascension," "we," "our," or "us") is an iOS app f
 
 **Subscription status.** Ascension Pro is an auto-renewing subscription handled by Apple through the App Store. We receive signed transaction information from Apple (such as product, status and expiry date) to turn Pro features on or off. We do not receive your payment card or Apple Account payment details.
 
+**Notifications.** If you allow notifications, we store your device's push token (an identifier Apple gives the app for sending notifications to your device) with your account. We use it only to send you friend requests, accepted requests and workouts or meals friends share with you. You can turn these off in Settings → Friend Notifications or in iOS Settings. Signing out or deleting your account removes the token, and it is also removed when Apple reports that the app is no longer installed. Reminders that Ascension schedules on your device (such as rest timer or check-in reminders) never leave your device.
+
+**Food search.** When you search for a food, the words you type are sent to our servers to search the shared catalog and, if needed, USDA FoodData Central (described below). Recent searches are kept for up to 7 days to make repeat searches faster. They are stored without your name, username or account ID.
+
 **Technical data.** Our servers keep short-lived operational logs (such as request details and errors) for up to 7 days to keep the service running and secure.
 
-**Foods you add to the shared catalog.** When you save a food that you entered manually, from a label scan, or from the community database, its details (name, brand, serving size and nutrition values) may be added to a shared food catalog so other users can find it. These entries are stored under an anonymous identifier, not your name or username. Product data from Open Food Facts is never added to the shared catalog.
+**Foods you add to the shared catalog.** When you save a food that you entered manually, from a label scan, or from the community database, its details (name, brand, serving size and nutrition values) may be added to a shared food catalog so other users can find it. These entries are stored under an anonymous identifier, not your name or username. Product data from Open Food Facts is never added to the shared catalog. When you log a food you found through USDA FoodData Central, that food may be added to the shared catalog using USDA's published values (not your own entries), so other users can find it.
 
 ## 2. How we use your information
 
 - To provide, maintain and sync your tracking features across your devices.
 - To authenticate your account and send verification and password-reset codes.
 - To calculate strength standards, nutrition targets, goals and progress.
-- To let you connect and share with friends you choose.
+- To let you connect and share with friends you choose, and to notify you about friend activity if you allow notifications.
 - To manage your Ascension Pro subscription.
 - To keep the service secure and prevent abuse.
 
@@ -38,8 +42,9 @@ We do **not** sell your personal information, show third-party advertising, trac
 ## 3. Who we share information with
 
 - **Friends you choose.** Only what you share, as described above.
-- **Service providers.** Amazon Web Services (hosting, database and sign-in) and Apple (App Store subscriptions) process data on our behalf.
+- **Service providers.** Amazon Web Services (hosting, database, sign-in and sending notifications) and Apple (App Store subscriptions and the Apple Push Notification service) process data on our behalf.
 - **Open Food Facts.** When you scan a barcode, our servers look it up using Open Food Facts, a public food database. Only the barcode number is sent.
+- **USDA FoodData Central.** When you search for a food, our servers may look up the words you typed in USDA FoodData Central, a public U.S. government food database. Only the search words are sent, never your name, account or device information.
 - **Legal reasons.** We may disclose information if required by law or to protect the rights and safety of our users.
 
 ## 4. Storage and security
@@ -48,11 +53,11 @@ Your data is stored on AWS infrastructure in the United States and is sent over 
 
 ## 5. Retention and account deletion
 
-We keep your data until you delete it or your account. You can permanently delete your account and associated data at any time in the app under **Settings → Account → Delete Account**. Deletion removes your profile, workouts, nutrition and weight logs, friend connections, shares you sent that are still waiting in other users' inboxes, and your sign-in account. Foods contributed to the shared catalog are stored without your identity and may remain. Short-lived operational logs expire on their own within 7 days.
+We keep your data until you delete it or your account. You can permanently delete your account and associated data at any time in the app under **Settings → Account → Delete Account**. Deletion removes your profile, workouts, nutrition and weight logs, friend connections, shares you sent that are still waiting in other users' inboxes, and your sign-in account. Foods contributed to the shared catalog are stored without your identity and may remain. Your device's push token is deleted with your account. Short-lived operational logs and cached food searches expire on their own within 7 days.
 
 ## 6. Your choices and rights
 
-You can view and edit your profile and logs in the app, change what you share with each friend, remove friends or block users, turn off camera or Apple Health access in iOS Settings, and delete your account. Depending on where you live, you may have additional rights to access, correct or delete your information. To make a request, contact us using the details below.
+You can view and edit your profile and logs in the app, change what you share with each friend, remove friends or block users, turn off friend notifications in the app or iOS Settings, turn off camera or Apple Health access in iOS Settings, and delete your account. Depending on where you live, you may have additional rights to access, correct or delete your information. To make a request, contact us using the details below.
 
 ## 7. Children
 
